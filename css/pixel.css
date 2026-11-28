@@ -110,7 +110,6 @@ dialog h2 { font:700 1.4rem/1.2 var(--font); letter-spacing:0; text-transform:no
 .broadcast-label { flex-shrink:0; padding:0 8px; font-size:10px; font-weight:700; letter-spacing:.08em; color:#0a0e19; background:#f2a93b; height:100%; display:flex; align-items:center; }
 .ticker-wrap { flex:1; overflow:hidden; height:100%; display:flex; align-items:center; }
 .ticker-content { will-change:transform; white-space:nowrap; display:inline-block; animation:tickerScroll 28s linear infinite; font-size:11px; color:#c8d4ec; padding-left:100%; will-change:transform; }
-.ticker-content:hover { animation-play-state:paused; }
 @keyframes tickerScroll { 0%{transform:translateX(0)} 100%{transform:translateX(-100%)} }
 /* machine diagnostic badges */
 .diag-badge { display:inline-block; margin:4px 0 2px; padding:2px 8px; border-radius:3px; font-size:10px; font-weight:700; letter-spacing:.04em; }
