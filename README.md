@@ -1,5 +1,28 @@
 # Economy
 
+## Project status: finished and archived (30 November 2026)
+**Play it:** https://thamuzlegend10-star.github.io/Economy-/ (runs in the browser, progress is saved on your own device only).
+
+Economy is a browser business simulation in plain JavaScript with no build step and no dependencies. It is modelled on the public description of MonsoonSIM: you run a shop, then a warehouse, a factory and a delivery fleet, against bank, staff, rivals and B2B buyers, and are scored on ten KPIs.
+
+**What is in it**
+- Shop, warehouse (with rent terms, pallet slots and a yard that overflows), juice and electronics factory, own and hired trucks, nine-city delivery map.
+- Money: a double-entry ledger behind every figure, a bank with a credit rating from AAA to DDD, payment terms (Net 7, 14, 30), blanket orders, delivery damage inspection with claims.
+- People: staff roles, morale and labour strikes.
+- Markets: location catalog with simulated rivals, B2B tenders with part deliveries, service contracts, seasonality and forecasts.
+- Modes: standard, infinite and online rooms with a 6-digit code; a complexity level from beginner to expert.
+- 399 automated tests (`npm test`) cover the economics, saves, screens and the live room rules.
+
+**Honest limits** (full list in `docs/FINAL_AUDIT.md`)
+- Every number is a game-balancing estimate, not real market data. Districts and rivals are simulated.
+- Online rooms trust the players' browsers; there is no authoritative server.
+- Against my own feature list (`replica/features.csv`) the game scores 95.3 percent weighted parity. That is a self-assessment, not an independent comparison, and no MonsoonSIM screenshots or code were used.
+- Not built: accrual accounting mode, more than nine branches, fulfil-by-outsource, live data export to files, minimum bidders on shared tenders, true per-module complexity.
+
+**Run it yourself:** open `index.html` through any static server (for example `python3 -m http.server`), or run `npm test` with Node 20 or newer. No install step.
+
+No further work is planned. Issues and forks are welcome, but nothing here is being actively maintained.
+
 2D business simulation. Run a corner shop inside a small business district: order stock from suppliers, receive truck deliveries in the warehouse, fill shelves, serve customers, hire staff, use the bank, and read daily reports built from a double-entry ledger.
 
 ## Learning the game
