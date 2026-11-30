@@ -735,3 +735,7 @@ dialog.menu:has(#menuSetup:not([hidden])) { width:min(960px,96vw); }
 
 /* Keep a number update in the side panel or header from re-laying out the whole page. */
 #side, .hud .pill { contain:layout style; }
+
+/* Project-stopped notice on the start menu */
+.stopped { display:flex; flex-direction:column; gap:3px; margin:0 0 12px; padding:11px 14px; border-radius:var(--radius); background:var(--surface-2); border:1px solid var(--brass); border-left-width:4px; text-align:left; }
+.stopped b { color:var(--brass); font-size:.95rem; } .stopped span { color:var(--muted); font-size:.85rem; line-height:1.4; }
