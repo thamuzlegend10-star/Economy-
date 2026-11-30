@@ -1,7 +1,9 @@
 # Economy
 
-## Project status: finished and archived (30 November 2026)
-**Play it:** https://thamuzlegend10-star.github.io/Economy-/ (runs in the browser, progress is saved on your own device only).
+## Project status: shut down (30 November 2026)
+**The game is closed and can no longer be played online.** The site at https://thamuzlegend10-star.github.io/Economy-/ now shows only a closure card with an apology. Saves were stored on each player's own device and are no longer reachable from the site.
+
+The source stays here for reference. The last playable version of the site is commit `a7f0565`; the game's page is kept as `archive/index.game.html` (it cannot start from there, because its file links point to the old location). To run the game again, copy that file back to `index.html` and serve the folder with any static server.
 
 Economy is a browser business simulation in plain JavaScript with no build step and no dependencies. It is modelled on the public description of MonsoonSIM: you run a shop, then a warehouse, a factory and a delivery fleet, against bank, staff, rivals and B2B buyers, and are scored on ten KPIs.
 
@@ -19,9 +21,9 @@ Economy is a browser business simulation in plain JavaScript with no build step 
 - Against my own feature list (`replica/features.csv`) the game scores 95.3 percent weighted parity. That is a self-assessment, not an independent comparison, and no MonsoonSIM screenshots or code were used.
 - Not built: accrual accounting mode, more than nine branches, fulfil-by-outsource, live data export to files, minimum bidders on shared tenders, true per-module complexity.
 
-**Run it yourself:** open `index.html` through any static server (for example `python3 -m http.server`), or run `npm test` with Node 20 or newer. No install step.
+**Run it yourself (optional):** restore the page as described above, then serve the folder (for example `python3 -m http.server`), or run `npm test` with Node 20 or newer. No install step.
 
-No further work is planned. Issues and forks are welcome, but nothing here is being actively maintained.
+No further work is planned and nothing here is maintained.
 
 2D business simulation. Run a corner shop inside a small business district: order stock from suppliers, receive truck deliveries in the warehouse, fill shelves, serve customers, hire staff, use the bank, and read daily reports built from a double-entry ledger.
 

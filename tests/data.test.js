@@ -66,8 +66,8 @@ test("marketing has the five spec channels", () => {
   assert.equal(D.HR_ROLES.length, 6);
 });
 
-test("index.html loads every module with the build number (import map) so cached old modules cannot mix with a new main.js", async () => {
-  const fs = await import("node:fs"), html = fs.readFileSync(new URL("../index.html", import.meta.url), "utf8");
+test("The archived game page loads every module with the build number (import map) so cached old modules cannot mix with a new main.js", async () => {
+  const fs = await import("node:fs"), html = fs.readFileSync(new URL("../archive/index.game.html", import.meta.url), "utf8");
   const map = JSON.parse(html.match(/<script type="importmap">(.*?)<\/script>/s)[1]).imports, ver = html.match(/js\/main\.js\?v=(\w+)/)[1];
   const files = fs.readdirSync(new URL("../js/", import.meta.url)).filter(f => f.endsWith(".js") && f !== "main.js");
   for (const f of files) assert.equal(map["./js/" + f], `./js/${f}?v=${ver}`, f + " must be in the import map with the same version as main.js");
@@ -75,7 +75,7 @@ test("index.html loads every module with the build number (import map) so cached
 });
 
 test("the page carries Open Graph and Twitter tags, and the preview files exist", async () => {
-  const fs = await import("node:fs"), html = fs.readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const fs = await import("node:fs"), html = fs.readFileSync(new URL("../archive/index.game.html", import.meta.url), "utf8");
   for (const k of ["og:title", "og:description", "og:image", "og:url", "og:type"]) assert.match(html, new RegExp(`property="${k}"`), k);
   for (const k of ["twitter:card", "twitter:image"]) assert.match(html, new RegExp(`name="${k}"`), k);
   assert.match(html, /<meta name="description" content="[^"]{60,}"/); assert.match(html, /og:image" content="https:\/\/[^"]+\/og\.png(\?v=\w+)?"/);
